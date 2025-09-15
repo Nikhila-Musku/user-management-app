@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "ed13",
+      "username": "nikkireddy",
+      "dob": "2024-01-01",
+      "email": "nikhilareddy@gmail.com"
+    },
+    {
+      "id": "91fc",
+      "username": "nik",
+      "dob": "2025-08-06",
+      "email": "test1@gmail.com"
+    }
+  ]
+}
